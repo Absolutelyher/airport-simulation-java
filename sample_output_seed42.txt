@@ -1,0 +1,171 @@
+[  0.00s] Thread-Main            : Main: Asia Pacific Airport simulation starting (seed = 42).
+[  0.04s] Thread-ATC             : ATC: Control tower open. Expecting 6 flights.
+[  0.04s] Thread-FlightSchedule  : FlightSchedule: Plane-1 enters the airspace of Asia Pacific Airport.
+[  0.04s] Thread-Plane-1         : Plane-1: Requesting Landing.
+[  0.04s] Thread-FlightSchedule  : FlightSchedule: Next plane arrives in 2 s.
+[  0.06s] Thread-ATC             : ATC: Landing Permission granted for Plane-1.
+[  0.07s] Thread-ATC             : ATC: Gate-1 assigned for Plane-1.
+[  0.07s] Thread-Plane-1         : Plane-1: Landing.
+[  1.07s] Thread-Plane-1         : Plane-1: Landed.
+[  1.08s] Thread-Plane-1         : Plane-1: Coasting to Gate-1.
+[  2.05s] Thread-FlightSchedule  : FlightSchedule: Plane-2 enters the airspace of Asia Pacific Airport.
+[  2.05s] Thread-Plane-2         : Plane-2: Requesting Landing.
+[  2.05s] Thread-FlightSchedule  : FlightSchedule: Next plane arrives in 0 s.
+[  2.05s] Thread-ATC             : ATC: Landing Permission granted for Plane-2.
+[  2.05s] Thread-ATC             : ATC: Gate-2 assigned for Plane-2.
+[  2.05s] Thread-FlightSchedule  : FlightSchedule: Plane-3 enters the airspace of Asia Pacific Airport.
+[  2.05s] Thread-Plane-2         : Plane-2: Landing.
+[  2.05s] Thread-FlightSchedule  : FlightSchedule: Next plane arrives in 0 s.
+[  2.05s] Thread-Plane-3         : Plane-3: Requesting Landing.
+[  2.05s] Thread-FlightSchedule  : FlightSchedule: Plane-4 enters the airspace of Asia Pacific Airport.
+[  2.05s] Thread-Plane-4         : Plane-4: Requesting Landing.
+[  2.05s] Thread-FlightSchedule  : FlightSchedule: Next plane arrives in 2 s.
+[  2.06s] Thread-ATC             : ATC: Landing Permission Denied for Plane-3, Runway Busy. Keep circling.
+[  2.06s] Thread-ATC             : ATC: Landing Permission Denied for Plane-4, Runway Busy. Keep circling.
+[  2.58s] Thread-Plane-1         : Plane-1: Docked at Gate-1.
+[  2.59s] Thread-Passengers-1    : Plane-1's Passengers: Disembarking out of Plane-1 at Gate-1 (9 passengers).
+[  3.05s] Thread-Plane-2         : Plane-2: Landed.
+[  3.05s] Thread-ATC             : ATC: Landing Permission granted for Plane-3.
+[  3.05s] Thread-ATC             : ATC: Gate-3 assigned for Plane-3.
+[  3.05s] Thread-ATC             : ATC: Landing Permission Denied for Plane-4, Airport Full. Keep circling.
+[  3.05s] Thread-Plane-3         : Plane-3: Landing.
+[  3.05s] Thread-Plane-2         : Plane-2: Coasting to Gate-2.
+[  4.05s] Thread-Plane-3         : Plane-3: Landed.
+[  4.06s] Thread-FlightSchedule  : FlightSchedule: Plane-5 enters the airspace of Asia Pacific Airport.
+[  4.06s] Thread-Plane-3         : Plane-3: Coasting to Gate-3.
+[  4.06s] Thread-Plane-5         : Plane-5: Requesting Landing.
+[  4.06s] Thread-ATC             : ATC: Landing Permission Denied for Plane-5, Airport Full. Keep circling.
+[  4.06s] Thread-FlightSchedule  : FlightSchedule: Plane-6 is running out of fuel. Waiting until the airport is congested...
+[  4.35s] Thread-Passengers-1    : Plane-1's Passengers: All 9 passengers have disembarked.
+[  4.35s] Thread-Crew-1          : Plane-1's Ground Crew: Refilling supplies and cleaning Plane-1.
+[  4.35s] Thread-Plane-1         : Plane-1: Requesting the refuelling truck.
+[  4.35s] Thread-RefuelTruck     : RefuelTruck: Refuelling Plane-1 at Gate-1.
+[  4.56s] Thread-Plane-2         : Plane-2: Docked at Gate-2.
+[  4.56s] Thread-Passengers-2    : Plane-2's Passengers: Disembarking out of Plane-2 at Gate-2 (36 passengers).
+[  5.56s] Thread-Plane-3         : Plane-3: Docked at Gate-3.
+[  5.56s] Thread-Passengers-3    : Plane-3's Passengers: Disembarking out of Plane-3 at Gate-3 (3 passengers).
+[  5.92s] Thread-Crew-1          : Plane-1's Ground Crew: Supplies refilled and cabin cleaned.
+[  6.36s] Thread-Passengers-2    : Plane-2's Passengers: All 36 passengers have disembarked.
+[  6.36s] Thread-Crew-2          : Plane-2's Ground Crew: Refilling supplies and cleaning Plane-2.
+[  6.36s] Thread-Plane-2         : Plane-2: Requesting the refuelling truck.
+[  6.36s] Thread-Plane-2         : Plane-2: The only refuelling truck is busy - waiting for my turn.
+[  6.51s] Thread-RefuelTruck     : RefuelTruck: Finished refuelling Plane-1. Truck is free again.
+[  6.51s] Thread-RefuelTruck     : RefuelTruck: Refuelling Plane-2 at Gate-2.
+[  6.52s] Thread-Passengers-1    : Plane-1's Passengers: Embarking Plane-1 (30 new passengers).
+[  7.78s] Thread-Passengers-3    : Plane-3's Passengers: All 3 passengers have disembarked.
+[  7.78s] Thread-Crew-3          : Plane-3's Ground Crew: Refilling supplies and cleaning Plane-3.
+[  7.78s] Thread-Plane-3         : Plane-3: Requesting the refuelling truck.
+[  7.78s] Thread-Plane-3         : Plane-3: The only refuelling truck is busy - waiting for my turn.
+[  8.45s] Thread-Passengers-1    : Plane-1's Passengers: All 30 passengers are on board.
+[  8.45s] Thread-Plane-1         : Plane-1: Undocking from Gate-1.
+[  8.57s] Thread-RefuelTruck     : RefuelTruck: Finished refuelling Plane-2. Truck is free again.
+[  8.57s] Thread-RefuelTruck     : RefuelTruck: Refuelling Plane-3 at Gate-3.
+[  8.70s] Thread-Crew-2          : Plane-2's Ground Crew: Supplies refilled and cabin cleaned.
+[  8.70s] Thread-Passengers-2    : Plane-2's Passengers: Embarking Plane-2 (6 new passengers).
+[  8.95s] Thread-Plane-1         : Plane-1: Coasting to the runway.
+[  8.95s] Thread-FlightSchedule  : FlightSchedule: Plane-6 enters the airspace of Asia Pacific Airport.
+[  8.95s] Thread-Plane-6         : Plane-6: MAYDAY MAYDAY! Fuel shortage - requesting EMERGENCY landing.
+[  8.95s] Thread-ATC             : ATC: MAYDAY received from Plane-6 (fuel shortage). Emergency priority: it lands before the waiting planes.
+[  8.95s] Thread-ATC             : ATC: Airport status: Gate-1 = empty | Gate-2 = Plane-2 (docked) | Gate-3 = Plane-3 (docked) | on ground = 3/3 | circling = Plane-4, Plane-5, Plane-6
+[  8.95s] Thread-ATC             : ATC: Landing Permission Denied for Plane-6, Airport Full. Keep circling.
+[  9.82s] Thread-Crew-3          : Plane-3's Ground Crew: Supplies refilled and cabin cleaned.
+[  9.95s] Thread-Plane-1         : Plane-1: Requesting Taking off.
+[  9.95s] Thread-ATC             : ATC: Taking-off is granted for Plane-1. Runway reserved for departure.
+[  9.95s] Thread-Plane-1         : Plane-1: Taking-off.
+[ 10.38s] Thread-Passengers-2    : Plane-2's Passengers: All 6 passengers are on board.
+[ 10.38s] Thread-Plane-2         : Plane-2: Undocking from Gate-2.
+[ 10.41s] Thread-RefuelTruck     : RefuelTruck: Finished refuelling Plane-3. Truck is free again.
+[ 10.42s] Thread-Passengers-3    : Plane-3's Passengers: Embarking Plane-3 (31 new passengers).
+[ 10.89s] Thread-Plane-2         : Plane-2: Coasting to the runway.
+[ 10.95s] Thread-Plane-1         : Plane-1: Airborne. Left Asia Pacific Airport.
+[ 10.95s] Thread-ATC             : ATC: Landing Permission granted for Plane-6. (EMERGENCY, priority over waiting aircraft)
+[ 10.95s] Thread-ATC             : ATC: Gate-1 assigned for Plane-6.
+[ 10.95s] Thread-Plane-6         : Plane-6: Landing.
+[ 11.89s] Thread-Plane-2         : Plane-2: Requesting Taking off.
+[ 11.95s] Thread-Plane-6         : Plane-6: Landed.
+[ 11.95s] Thread-Plane-6         : Plane-6: Coasting to Gate-1.
+[ 11.96s] Thread-ATC             : ATC: Taking-off is granted for Plane-2. Runway reserved for departure.
+[ 11.96s] Thread-Plane-2         : Plane-2: Taking-off.
+[ 12.82s] Thread-Passengers-3    : Plane-3's Passengers: All 31 passengers are on board.
+[ 12.82s] Thread-Plane-3         : Plane-3: Undocking from Gate-3.
+[ 12.96s] Thread-Plane-2         : Plane-2: Airborne. Left Asia Pacific Airport.
+[ 12.96s] Thread-ATC             : ATC: Landing Permission granted for Plane-4.
+[ 12.96s] Thread-ATC             : ATC: Gate-2 assigned for Plane-4.
+[ 12.96s] Thread-Plane-4         : Plane-4: Landing.
+[ 13.32s] Thread-Plane-3         : Plane-3: Coasting to the runway.
+[ 13.46s] Thread-Plane-6         : Plane-6: Docked at Gate-1.
+[ 13.46s] Thread-Passengers-6    : Plane-6's Passengers: Disembarking out of Plane-6 at Gate-1 (28 passengers).
+[ 13.96s] Thread-Plane-4         : Plane-4: Landed.
+[ 13.96s] Thread-Plane-4         : Plane-4: Coasting to Gate-2.
+[ 14.33s] Thread-Plane-3         : Plane-3: Requesting Taking off.
+[ 14.33s] Thread-ATC             : ATC: Taking-off is granted for Plane-3. Runway reserved for departure.
+[ 14.33s] Thread-Plane-3         : Plane-3: Taking-off.
+[ 15.33s] Thread-Plane-3         : Plane-3: Airborne. Left Asia Pacific Airport.
+[ 15.33s] Thread-ATC             : ATC: Landing Permission granted for Plane-5.
+[ 15.33s] Thread-ATC             : ATC: Gate-3 assigned for Plane-5.
+[ 15.33s] Thread-Plane-5         : Plane-5: Landing.
+[ 15.46s] Thread-Plane-4         : Plane-4: Docked at Gate-2.
+[ 15.46s] Thread-Passengers-4    : Plane-4's Passengers: Disembarking out of Plane-4 at Gate-2 (19 passengers).
+[ 15.65s] Thread-Passengers-6    : Plane-6's Passengers: All 28 passengers have disembarked.
+[ 15.65s] Thread-Crew-6          : Plane-6's Ground Crew: Refilling supplies and cleaning Plane-6.
+[ 15.65s] Thread-Plane-6         : Plane-6: Requesting the refuelling truck.
+[ 15.65s] Thread-RefuelTruck     : RefuelTruck: Refuelling Plane-6 at Gate-1.
+[ 16.33s] Thread-Plane-5         : Plane-5: Landed.
+[ 16.33s] Thread-Plane-5         : Plane-5: Coasting to Gate-3.
+[ 17.32s] Thread-RefuelTruck     : RefuelTruck: Finished refuelling Plane-6. Truck is free again.
+[ 17.39s] Thread-Crew-6          : Plane-6's Ground Crew: Supplies refilled and cabin cleaned.
+[ 17.40s] Thread-Passengers-6    : Plane-6's Passengers: Embarking Plane-6 (11 new passengers).
+[ 17.52s] Thread-Passengers-4    : Plane-4's Passengers: All 19 passengers have disembarked.
+[ 17.52s] Thread-Plane-4         : Plane-4: Requesting the refuelling truck.
+[ 17.52s] Thread-RefuelTruck     : RefuelTruck: Refuelling Plane-4 at Gate-2.
+[ 17.52s] Thread-Crew-4          : Plane-4's Ground Crew: Refilling supplies and cleaning Plane-4.
+[ 17.83s] Thread-Plane-5         : Plane-5: Docked at Gate-3.
+[ 17.83s] Thread-Passengers-5    : Plane-5's Passengers: Disembarking out of Plane-5 at Gate-3 (14 passengers).
+[ 19.26s] Thread-Passengers-6    : Plane-6's Passengers: All 11 passengers are on board.
+[ 19.26s] Thread-Plane-6         : Plane-6: Undocking from Gate-1.
+[ 19.33s] Thread-Passengers-5    : Plane-5's Passengers: All 14 passengers have disembarked.
+[ 19.34s] Thread-Crew-5          : Plane-5's Ground Crew: Refilling supplies and cleaning Plane-5.
+[ 19.34s] Thread-Plane-5         : Plane-5: Requesting the refuelling truck.
+[ 19.34s] Thread-Plane-5         : Plane-5: The only refuelling truck is busy - waiting for my turn.
+[ 19.57s] Thread-RefuelTruck     : RefuelTruck: Finished refuelling Plane-4. Truck is free again.
+[ 19.57s] Thread-RefuelTruck     : RefuelTruck: Refuelling Plane-5 at Gate-3.
+[ 19.67s] Thread-Crew-4          : Plane-4's Ground Crew: Supplies refilled and cabin cleaned.
+[ 19.68s] Thread-Passengers-4    : Plane-4's Passengers: Embarking Plane-4 (13 new passengers).
+[ 19.76s] Thread-Plane-6         : Plane-6: Coasting to the runway.
+[ 20.76s] Thread-Plane-6         : Plane-6: Requesting Taking off.
+[ 20.76s] Thread-ATC             : ATC: Taking-off is granted for Plane-6. Runway reserved for departure.
+[ 20.76s] Thread-Plane-6         : Plane-6: Taking-off.
+[ 21.18s] Thread-RefuelTruck     : RefuelTruck: Finished refuelling Plane-5. Truck is free again.
+[ 21.66s] Thread-Crew-5          : Plane-5's Ground Crew: Supplies refilled and cabin cleaned.
+[ 21.66s] Thread-Passengers-5    : Plane-5's Passengers: Embarking Plane-5 (29 new passengers).
+[ 21.76s] Thread-Plane-6         : Plane-6: Airborne. Left Asia Pacific Airport.
+[ 22.14s] Thread-Passengers-4    : Plane-4's Passengers: All 13 passengers are on board.
+[ 22.14s] Thread-Plane-4         : Plane-4: Undocking from Gate-2.
+[ 22.64s] Thread-Plane-4         : Plane-4: Coasting to the runway.
+[ 23.64s] Thread-Plane-4         : Plane-4: Requesting Taking off.
+[ 23.64s] Thread-ATC             : ATC: Taking-off is granted for Plane-4. Runway reserved for departure.
+[ 23.64s] Thread-Plane-4         : Plane-4: Taking-off.
+[ 24.10s] Thread-Passengers-5    : Plane-5's Passengers: All 29 passengers are on board.
+[ 24.10s] Thread-Plane-5         : Plane-5: Undocking from Gate-3.
+[ 24.60s] Thread-Plane-5         : Plane-5: Coasting to the runway.
+[ 24.64s] Thread-Plane-4         : Plane-4: Airborne. Left Asia Pacific Airport.
+[ 25.60s] Thread-Plane-5         : Plane-5: Requesting Taking off.
+[ 25.60s] Thread-ATC             : ATC: Taking-off is granted for Plane-5. Runway reserved for departure.
+[ 25.60s] Thread-Plane-5         : Plane-5: Taking-off.
+[ 26.60s] Thread-Plane-5         : Plane-5: Airborne. Left Asia Pacific Airport.
+[ 26.60s] Thread-ATC             : ATC: ================ END OF SIMULATION - SANITY CHECKS ================
+[ 26.60s] Thread-ATC             : ATC: Check 1 - all 3 gates are empty ............ PASSED
+[ 26.60s] Thread-ATC             : ATC: Check 2 - no aircraft left on the ground (0) ..... PASSED
+[ 26.60s] Thread-ATC             : ATC: Check 3 - runway is free .......................... PASSED
+[ 26.61s] Thread-ATC             : ATC: Check 4 - landing and take-off queues are empty ... PASSED
+[ 26.61s] Thread-ATC             : ATC: Check 5 - never more than 3 aircraft on ground (peak 3) ... PASSED
+[ 26.61s] Thread-ATC             : ATC: Check 6 - no runway/gate misuse detected (0) ..... PASSED
+[ 26.61s] Thread-ATC             : ATC: Check 7 - every plane was served (6/6) ....... PASSED
+[ 26.61s] Thread-ATC             : ATC: ======================== STATISTICS ========================
+[ 26.61s] Thread-ATC             : ATC: Planes served ........... 6 of 6
+[ 26.61s] Thread-ATC             : ATC: Passengers disembarked .. 109
+[ 26.61s] Thread-ATC             : ATC: Passengers boarded ...... 120
+[ 26.61s] Thread-ATC             : ATC: Waiting time before landing clearance (circling time):
+[ 26.61s] Thread-ATC             : ATC:    Maximum = 11.27 s | Average = 4.20 s | Minimum = 0.00 s
+[ 26.61s] Thread-ATC             : ATC: Total simulation time ... 26.6 s
+[ 26.61s] Thread-Main            : Main: All threads finished. Total run time = 26.6 s (limit 60 s).
